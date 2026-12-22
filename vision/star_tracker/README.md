@@ -4,9 +4,6 @@ Sistema de visión artificial y aprendizaje automático para la detección de es
 
 Proyecto desarrollado en el **Grado en Ingeniería Electrónica Industrial y Automática** — Escuela Superior de Ciencias Experimentales y Tecnología (ESCET), **Universidad Rey Juan Carlos (URJC)**.
 
-<!-- Si subes el póster en PNG a esta carpeta, descomenta la línea siguiente para mostrarlo en portada -->
-<!-- ![Póster del proyecto](./poster_star_tracker.png) -->
-
 ## Objetivo
 
 Diseñar un algoritmo capaz de identificar patrones estelares de forma robusta frente a interferencias visuales causadas por objetos no estelares (como planetas o satélites), manteniendo invarianza ante rotaciones y cambios de escala.
@@ -44,11 +41,11 @@ Se evaluaron **6 constelaciones**: Casiopea, Cruz del Sur, Escorpio, Leo, Orión
 | Yale BSC5 — `0°` (con interferencias y filtro) | 270 / 300 | **90,00** |
 | Yale BSC5 — `45°`, `135°`, `270°` | 270 / 300 | 90,00 |
 | Yale BSC5 — `90°`, `180°`, `225°`, `315°` | 269 / 300 | 89,67 |
-| Yale BSC5 — `0°` (sin filtrado por área) | — | **24,00** |
+| Yale BSC5 — `0°` (sin filtrado por área) | — | **24** |
 
 - **Robustez a rotaciones:** variación máxima de **0,33 puntos porcentuales** entre `0°` y `315°`.
 - **Impacto del filtrado por área:** al desactivarlo, la exactitud cae del `90,00 %` al `24 %`.
-- **Rendimiento por clase (Yale `0°`):** mayor tasa de acierto en **Casiopea (`96 %`)** y menor en **Orión (`84 %`)**, con confusiones puntuales hacia Cruz del Sur y Escorpio.
+- **Rendimiento por clase (Yale `0°`):** mayor tasa de acierto en **Casiopea (`96 %`)** y menor en **Orión (`84 %`)**, confundida principalmente con Cruz del Sur y Escorpio.
 
 ## Limitaciones y trabajo futuro
 
@@ -57,9 +54,8 @@ Se evaluaron **6 constelaciones**: Casiopea, Cruz del Sur, Escorpio, Leo, Orión
 
 ## Documentación y archivos
 
-- `ProyectoConstelaciones.pdf` — Informe técnico completo.
-- `poster_star_tracker.pdf` — Póster resumen del proyecto.
-- *(Añade aquí tus scripts o carpeta de código si los subes al repositorio).*
+- [`ProyectoConstelaciones.pdf`](./ProyectoConstelaciones.pdf) — Informe técnico completo.
+- [`Poster Paper Vision.pdf`](./Poster%20Paper%20Vision.pdf) — Póster resumen del proyecto.
 
 ## Autores
 
