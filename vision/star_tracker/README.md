@@ -58,7 +58,7 @@ Se evaluaron **6 constelaciones**: Casiopea, Cruz del Sur, Escorpio, Leo, Orión
 ## Documentación y archivos
 
 - `ProyectoConstelaciones.pdf` — Informe técnico completo.
-- `poster_star_tracker.png` — Póster resumen del proyecto.
+- `poster_star_tracker.pdf` — Póster resumen del proyecto.
 - *(Añade aquí tus scripts o carpeta de código si los subes al repositorio).*
 
 ## Autores
